@@ -1,0 +1,16 @@
+name: toastory_flutter
+description: Toasts, dialogs, action sheets, and progress overlays for Flutter with queued and replace-in-place notifications.
+version: 1.0.0
+homepage: https://toastory.tashanto.com
+repository: https://github.com/iamtashanto/toastory-flutter
+issue_tracker: https://github.com/iamtashanto/toastory-flutter/issues
+topics: [toast, dialog, overlay, flutter]
+environment:
+  sdk: ^3.8.0
+  flutter: '>=3.35.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
